@@ -1,0 +1,21 @@
+SOL 103
+CEND
+ECHO=NONE
+  DISPLACEMENT (plot) = ALL
+SUBCASE       1
+  SUBTITLE  = MODAL
+  SPC =        100
+  METHOD =       200
+BEGIN BULK
+PARAM,AUTOSPC,NO      
+PARAM,MAXRATIO,1.0+8   
+PARAM,POST,-1  
+PARAM, GRDPNT, 0
+$
+EIGRL,200,,,20
+$
+include 'include\Add your file name here.bdf'
+$
+SPCADD,100,1
+$
+ENDDATA
