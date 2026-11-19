@@ -14,7 +14,7 @@ PARAM, GRDPNT, 0
 $
 EIGRL,200,,,20
 $
-include 'include\Add your file name here.bdf'
+include 'include\$2345678.bdf'
 $
 SPCADD,100,1
 $
